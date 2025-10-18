@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Land Laws Helper Chatbot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap" role="application">
+    <div class="header">
+      <div class="avatar">LN</div>
+      <div class="hmeta">
+        <div class="title">Land Laws Helper</div>
+        <div class="sub">Chatbot • Kerala Land Acts & Rules</div>
+      </div>
+      <button class="btn ghost small" id="restart">Restart</button>
+    </div>
+
+    <div class="msgs" id="msgs" aria-live="polite"></div>
+
+    <div class="actions">
+      <div class="select" id="currentChoice">Choose language • Topic</div>
+      <button class="btn small" id="openLang">Choose</button>
+    </div>
+    <div class="note">Tip: Select a language, then pick a topic to download the related Acts PDF.</div>
+  </div>
+
+  <div class="panel" id="panel">
+    <h4 id="panelTitle">Choose Language</h4>
+    <div class="list" id="panelList"></div>
+    <div class="panel-footer">
+      <button class="btn ghost small" id="panelClose">Close</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="text.js"></script>
+</body>
+</html>
